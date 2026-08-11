@@ -1,0 +1,6 @@
+{
+  "name": "VirtualMe Security Gateway",
+  "description": "AI-Powered Universal Web Security Gateway & Sandboxed Web Browser for threat detection, link and APK risk analysis, and safe web browsing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
